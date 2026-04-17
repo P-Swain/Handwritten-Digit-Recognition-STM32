@@ -1,0 +1,7 @@
+../Core/Src/touch_app.c:23:6:Read_TouchPanel	11
+../Core/Src/touch_app.c:104:6:Read_Image	5
+../Core/Src/touch_app.c:127:6:Convert_To_AIIn_Data	3
+../Core/Src/touch_app.c:140:6:Display_AI_Output	4
+../Core/Src/touch_app.c:183:13:Bubblesort	5
+../Core/Src/touch_app.c:209:6:LCD_Config	1
+../Core/Src/touch_app.c:235:6:Draw_Menu	1

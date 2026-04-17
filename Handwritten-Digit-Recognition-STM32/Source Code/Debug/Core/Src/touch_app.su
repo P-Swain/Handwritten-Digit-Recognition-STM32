@@ -1,0 +1,7 @@
+../Core/Src/touch_app.c:23:6:Read_TouchPanel	48	static
+../Core/Src/touch_app.c:104:6:Read_Image	32	static
+../Core/Src/touch_app.c:127:6:Convert_To_AIIn_Data	24	static
+../Core/Src/touch_app.c:140:6:Display_AI_Output	176	static
+../Core/Src/touch_app.c:183:13:Bubblesort	32	static
+../Core/Src/touch_app.c:209:6:LCD_Config	8	static
+../Core/Src/touch_app.c:235:6:Draw_Menu	8	static
